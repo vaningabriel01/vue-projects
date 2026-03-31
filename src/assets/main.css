@@ -1,0 +1,14 @@
+@import './base.css';
+
+/* Centraliza a tela */
+#app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Título */
+.video-container h2 {
+  margin-bottom: 10px;
+}
